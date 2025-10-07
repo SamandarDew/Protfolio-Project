@@ -1,0 +1,204 @@
+body {
+    background-color: #0c0b1a;
+    color: white;
+}
+.main-header{
+    margin-left: 25px;
+}
+.main-header h1 {
+    text-align: center;
+    color: white;
+}
+
+.navigation__items {
+    list-style: none;
+    margin-left: 30px;
+    
+}
+
+.navigation_item {
+    display: inline-block;
+    margin: 20px 20px;
+    font-size: 20px;
+}
+
+.navigation_item a {
+    text-decoration: none;
+    color: white;
+}
+
+.navigation_item a:hover {
+    color: blue;
+}
+.navigation_register {
+    display: inline-block;
+    margin-left: 100px;
+}
+.login-button {
+    font-size: larger;
+    height: 35px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: rgb(36, 36, 224);
+    color: white;
+    border-color: rgb(36, 36, 224);
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 275px;
+}
+.signup-button {
+    height: 35px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: rgb(36, 36, 224);
+    color: white;
+    border-color: rgb(36, 36, 224);
+    font-weight: bold;
+    font-size: larger;
+    margin-left: 20px;
+}
+
+.signup-button:hover {
+    background-color: rgb(6, 0, 182);
+    color: rgb(21, 0, 255);
+    border-color: rgb(36, 36, 224);
+    transform: scale(1.1);
+    transition: transform 0.5s ease;    
+
+}
+.login-button:hover {
+    background-color: rgb(6, 0, 182);
+    color: rgb(21, 0, 255);
+    border-color: rgb(36, 36, 224);
+    transform: scale(1.1);
+    transition: transform 0.5s ease;    
+    
+}
+
+.main-content-section {
+    margin-top: 80px;
+    margin-left: 120px;
+    margin-right: 120px;
+    margin-bottom: 100px;
+    display: flex;
+}
+
+.left-side h1 {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.left-side h3 {
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+.left-side {
+    width: 40%;
+}
+.button1 {
+    background-color: rgb(36, 36, 224);
+    color: white;
+    border-color: rgb(36, 36, 224);
+    margin-right: 10px;
+    margin-top: 15px;
+    height: 50px;
+    width: 180px;
+    border-radius: 15px;
+    border-color: white;
+    font-weight: bold;    
+    transition: transform 0.5s ease;    
+
+}
+
+
+
+.button2 {
+    background-color: #0d1e0c;
+    border-color: rgb(36, 36, 224);
+    color: rgb(36, 36, 224);
+    border-width: 2;
+    margin-top: 15px;
+    height: 50px;
+    width: 180px;
+    border-radius: 15px;
+    border-color: white;
+    font-weight: bold;
+    transition: transform 0.5s ease;    
+}
+
+.button1:hover {
+    background-color: rgb(0, 182, 12);
+    color: rgb(21, 0, 255);
+    border-color: rgb(36, 36, 224);
+    transform: scale(1.1);
+} 
+.button2:hover {
+    background-color: rgb(255, 0, 0);
+    color: rgb(229, 255, 0);
+    border-color: rgb(36, 36, 224);
+    transform: scale(1.1);
+}
+.rigth-side {
+    margin-left: 300px;
+    position: relative;
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6); 
+}
+
+.rigth-side img {
+    height: 100%;
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 0 300px rgb(122, 122, 122);
+    object-fit: cover;
+    transition: transform 0.8s ease;    
+}
+
+.rigth-side img:hover {
+    transform: scale(1.1);
+}
+
+.main-foter h4 {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.flying-tag:hover {
+    transform: scale(1.05);
+}
+.flying-tag {
+    position: absolute;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    font-weight: 520;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    transition: transform 0.5s ease;
+}
+.icon1 {
+    left: -80px;
+    top: 50%;
+    transition: transform 0.8s ease;    
+    transform: translateY(-50%);
+    animation: drift1 6s 
+}
+.icon2 {
+    right: -80px;
+    top: 20%;
+    animation: drift2 7s ;
+    transition: transform 0.8s ease;    
+
+}
+.icon3 {
+    right: -80px;
+    bottom: 15%;
+    animation:  drift3 8s;
+    transition: transform 0.8s ease;    
+}
